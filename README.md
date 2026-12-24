@@ -1,31 +1,26 @@
 # Tic-Tac-Toe
 
-A lightweight browser-based, two-player Tic-Tac-Toe game built with vanilla JavaScript, HTML and CSS.
+A lightweight, browser-based two-player Tic-Tac-Toe game built with **HTML, CSS and vanilla JavaScript**. The project demonstrates turn-based state management, win-condition evaluation and a simple restartable game loop.
 
 ## Features
 
 - Alternating X and O turns.
 - Win detection across rows, columns and diagonals.
-- Draw detection when the board is full.
-- Prevents moves after a completed game.
-- Restart flow for a new round.
+- Draw detection when all cells are occupied.
+- Prevents moves on occupied cells and after a game has ended.
+- Restart flow for a fresh round.
 
 ## Run locally
 
-No build step or package installation is required.
-
-1. Clone the repository.
-2. Open `index.html` in a modern browser.
-3. Select an empty cell to make a move.
-4. Use the restart control after a win or draw.
-
-For a local HTTP server, run:
+No package installation or build step is required.
 
 ```bash
+git clone https://github.com/harshit2k9/tictactoe.git
+cd tictactoe
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000.
+Open `http://localhost:8000` in a modern browser. You can also open `index.html` directly.
 
 ## Project structure
 
@@ -33,17 +28,19 @@ Then open http://localhost:8000.
 - `style.css` — layout and visual styling.
 - `script.js` — turn state, board updates, winner detection and reset behavior.
 
-## Engineering notes
+## Validation checklist
 
-The game is a client-side learning project. It has no server, online multiplayer, persistent scores, AI opponent or automated test suite. Game state is held in browser memory and resets when the page is reloaded.
-
-When changing game logic, validate:
-- X wins and O wins on every winning line.
+When modifying game logic, verify:
+- X and O wins on each row, column and diagonal.
 - A full-board draw.
-- Repeated clicks on occupied cells.
+- Clicks on occupied cells.
 - Attempts to play after a terminal state.
-- Reset after both wins and draws.
+- Restart after both a win and a draw.
+
+## Scope and limitations
+
+This is a client-side learning project. It does not include online multiplayer, an AI opponent, persistent scores, a backend or an automated test suite. Game state is held in browser memory and resets on reload.
 
 ## License
 
-No license is declared unless a separate LICENSE file is present.
+No license is currently declared.
